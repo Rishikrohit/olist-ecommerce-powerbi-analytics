@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Power BI temporary/lock files
+*.pbix.lock
+~$*.pbix
+
+# Raw Kaggle CSVs (download from Kaggle: olistbr/brazilian-ecommerce)
+data/*.csv
+*.csv
